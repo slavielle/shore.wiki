@@ -6,7 +6,9 @@
 * shore stop : Stop container.
 * shore stop all : Stops all shore driven containers currently running.
 * shore bash : Open a console on container.
+
 # Bundle commands
+
 ## MySQL Bundle 
 * shore mysql-console : Displays MySQL console (logged as project user).
 * shore mysql-import : Import a database in the project database.
