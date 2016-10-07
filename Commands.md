@@ -31,7 +31,8 @@ Lets get a case ... You have a website using gulp to build all your web front st
 * form your host : open a container-size console with `shore bash -d`,
 * from that container-side console : go to the suitable directory where your gulpfile stands,
 * run the `gulp` command
-not that boring as long as you keep your container-size console open :)
+
+Not that boring as long as you keep your container-size console open :)
 But you can also create your own command to be executed directly from your host
 
 [to be continued]
