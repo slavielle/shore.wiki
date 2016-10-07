@@ -20,7 +20,7 @@
     *-d: (detach) Execute command in a new console.
 * `shore mysql-import` : Import a database in the project database.
 
-# Apache2 Bundle commands
+## Apache2 Bundle commands
 * shore apache2-log [OPTIONS] : Display the Apache error log (using tail command with follow option)
   * OPTIONS: 
     * -d: (detach) Execute command in a new console.
