@@ -24,3 +24,13 @@
 * shore apache2-log [OPTIONS] : Display the Apache error log (using tail command with follow option)
   * OPTIONS: 
     * -d: (detach) Execute command in a new console.
+
+# Make your own
+Shore is made to create new commands easily, and it could be really useful. 
+Lets get a case ... You have a website using gulp to build all your web front stuff. So you've configured your node bundle in order to install node, npm, gulp, performed your npm install ... cool. so now, to call gulp you have to do this : 
+* form your host : open a container-size console with `shore bash -d`,
+* from that container-side console : go to the suitable directory where your gulpfile stands,
+* run the `gulp` command
+not that boring as long as you keep your container-size console open :)
+But you can also create your own command to be executed directly from your host
+[to be continued]
