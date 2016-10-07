@@ -9,7 +9,7 @@
   * OPTIONS: 
     * -d: (detach) Execute command in a new console.
 * `shore version` : Show le shore version information.
-* `shore project` : List all shore projects on your computer and provide important information about them
+* `shore projects` : List all shore projects on your computer and provide important information about them
 
 # Bundle commands
 
