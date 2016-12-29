@@ -7,6 +7,14 @@ Shore basically performs 2 things :
 
 That means .shore directory standing into your project contains a quasi stand alone version of Shore. Having it commited in your project repository makes you to be sure to run it as it was installed and configured. You can update shore on you host machine and shore versions may not be compatible between each other. But you can have different shore versions installed among your projects and still be able to run all of them because the shore command execute what you have in your project's .shore directory.
 
+# Why a all-in-single-container logic ?
+
+Well, it’s true that it's discouraged to do that in a normal Docker use, but ... it works pretty well though.
+
+Beside my vision of a shore project’s environment is kind of a box you can easily close, reopen, archive, and give. This philosophy seems not quite compatible with multiple containers used for multiple projects simultaneously.
+
+So I opted in for the all-in-the-box option.
+
 # Why shore doen't use Dockerfiles ?
 [To write]
 
