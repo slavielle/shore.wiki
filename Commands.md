@@ -8,6 +8,7 @@
 * `shore bash [OPTIONS]` : Open a console on the current shore environment.
   * OPTIONS: 
     * -d: (detach) Execute command in a new console.
+    * -r: log in as root
 * `shore version` : Show le shore version information.
 * `shore projects` : List all shore projects on your computer and provide important information about them
 
