@@ -21,4 +21,3 @@ This way you can easily archive and restore or share your Docker image with coll
 
 * For a lead developer: 
   - To be able to setup development environment using a build-in profiles and bundles quickly and effectively.
-
