@@ -1,4 +1,4 @@
-### A runtime environment for web development builds on top of Docker
+### A runtime environment for web development built on top of Docker
 
 As a web developer developing websites using, among others, Drupal and Symfony, I’m interested in Docker as a local runtime environment for projects I'm working on. I previously worked with VM, but found it slow and kind of weighing. Hence, I was looking for something having similar advantages but lightweight and powerful.
 
