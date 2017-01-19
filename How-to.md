@@ -4,7 +4,7 @@ As in a normal system, a container's system has a /etc/hosts that can be used to
 But unfortunately each time a container start, this file is rewrited by docker, deleting any change you made.
 
 To deal with this you can add a and customize a start script in your project bundle : 
-```
+```bash
 #!/bin/bash
 
 . $(dirname "$0")/../../_common.sh
